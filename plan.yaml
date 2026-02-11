@@ -1,0 +1,103 @@
+quarterly_priorities:
+  Q3-2024:
+    - Literature survey: LLM reasoning, RL for LLMs, VLM hallucination, truthfulness
+    - Reproduce baseline experiments from existing papers in memory
+    - Define 1-2 narrow project ideas aligned with interests
+  Q4-2024:
+    - Prototype experiments for chosen project(s)
+    - Implement evaluation protocols and datasets (use existing repos when available)
+    - Draft first workshop-style paper outline
+  Q1-2025:
+    - Scale up experiments; refine methods
+    - Begin writing full conference paper
+    - Submit to appropriate venue (TBD)
+  Q2-2025:
+    - Finalize and submit main paper (TBD)
+    - Prepare follow-up experiments and potential second short paper
+monthly_milestones:
+  2024-07:
+    - Complete comprehensive literature review on LLM reasoning, RL, VLM hallucination, truthfulness/interpretability
+    - Inventory available codebases from memory (Universal_Truthfulness_Hyperplane, Vision4Chart, SynLogic)
+    - Meet with advisor (Prof. Junxian He) to select primary project (TBD)
+  2024-08:
+    - Reproduce key baselines from On the Universal Truthfulness Hyperplane and In-Context Sharpness
+    - Identify gaps and refine project scope
+  2024-09:
+    - Implement prototype models and evaluation pipelines
+    - Collect/prepare datasets (TBD)
+  2024-10:
+    - Run initial experiments; document results
+    - Draft workshop paper outline and identify target workshop (TBD)
+  2024-11:
+    - Iterate on model; include RL components if pursuing LLM reasoning
+    - Prepare submission to workshop or arXiv (TBD)
+  2024-12:
+    - Assemble results into a draft full paper
+    - Plan larger-scale experiments for Q1-2025
+  2025-01:
+    - Scale experiments; run ablations
+    - Seek internal feedback (advisor, co-authors)
+  2025-02:
+    - Solidify paper draft; prepare figures and appendices
+    - Decide final target conference (TBD)
+  2025-03:
+    - Submit to chosen venue or arXiv (TBD)
+    - Begin next-phase experiments
+  2025-04:
+    - Address reviewer feedback or iterate on alternate experiments
+    - If no significant results by month 4, trigger contingency branch (see submission_pipeline)
+  2025-05:
+    - Prepare resubmission or new submission targeting a different venue
+    - Submit follow-up short paper or workshop abstract
+  2025-06:
+    - Consolidate results from Year 1, prepare year-end report and plan Year 2
+publication_submission_pipeline:
+  primary:
+    - Target timeline: Draft by 2024-12, Submit by 2025-03
+    - Target venues: TBD (based on advisor guidance and project fit)
+  contingency_no_results_by_month_4:
+    - Actions:
+      - Re-evaluate experimental setup and assumptions
+      - Narrow scope to a smaller empirical contribution (e.g., dataset, diagnostic analyses)
+      - Prepare a workshop/short paper or arXiv technical report by 2025-04
+  contingency_paper_rejection:
+    - Actions:
+      - Incorporate reviewer feedback and resubmit to next-tier conference or workshop
+      - Extract smaller publishable units (diagnostic, dataset, code) and submit to workshops or archives
+skills_growth_forecast:
+  current_skills_from_memory:
+    - Natural Language Processing
+    - Machine Learning
+    - Research experience (multiple papers, internships)
+    - Code repositories: Universal_Truthfulness_Hyperplane, Vision4Chart, SynLogic
+  target_skills_end_of_year:
+    - Advanced LLM fine-tuning and RL techniques for reasoning
+    - VLM evaluation and hallucination mitigation methods
+    - Experimental design and large-scale evaluation
+    - Paper writing and submission workflow
+risks:
+  - risk: Slow experimental progress due to compute constraints
+    mitigation: Leverage existing codebases from memory, prioritize efficient baselines, request compute from advisor/lab
+  - risk: Project scope too broad for Year 1
+    mitigation: Set a narrow, testable hypothesis in Q3 and Q4; use contingency branch to pivot to dataset/diagnostic
+  - risk: Lack of clear target venue
+    mitigation: Discuss venue selection with advisor early; plan for arXiv + workshop as backup
+  - risk: Dependence on co-authors or external code with unknown timelines
+    mitigation: Reproduce minimal baselines independently; modularize code to swap components
+  - risk: Paper rejection
+    mitigation: Prepare resubmission and extract smaller publishable units; pre-register workshop submissions
+checks:
+  Q3-2024:
+    - Completed literature review and codebase inventory
+    - Selected primary project idea (TBD)
+  Q4-2024:
+    - Working prototype and initial experimental results
+    - Draft workshop paper outline
+  Q1-2025:
+    - Complete scaled experiments and ablations
+    - Prepared full paper draft
+  Q2-2025:
+    - Submitted main paper and at least one follow-up short submission or arXiv report
+notes:
+  - Unknown dates left as TBD: specific conference submission deadlines, advisor meeting times, dataset availability
+  - All items are grounded on the publications, internships, skills, and affiliations present in memory
